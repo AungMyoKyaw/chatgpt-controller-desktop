@@ -22,7 +22,7 @@ A native macOS control center that exposes a private, authenticated HTTP interfa
 > [!IMPORTANT]
 > **Independent, unofficial project.** This is browser automation of a user-controlled ChatGPT session, **not** the official OpenAI API, an OpenAI product, or a way around ChatGPT subscription limits. Users sign in on chatgpt.com in the embedded macOS WebKit window. The app never collects passwords. Native HTTP uses temporary access tokens in backend process memory; they are not exposed to local API clients.
 
-![ChatGPT Controller — Getting started, connected](docs/screenshots/getting-started-connected.png)
+![ChatGPT Controller — Getting started, connected](media/raw/macos/getting-started-connected.png)
 
 ## Why it exists
 
@@ -145,9 +145,9 @@ Real application screens from the macOS build. Browser and controller status ref
 
 |                               Getting started                                |                                     API access                                      |
 | :--------------------------------------------------------------------------: | :---------------------------------------------------------------------------------: |
-| ![Getting started setup steps](docs/screenshots/getting-started-offline.png) |      ![API access with masked controller key](docs/screenshots/api-access.png)      |
+| ![Getting started setup steps](media/raw/macos/getting-started-offline.png) |      ![API access with masked controller key](media/raw/macos/api-access.png)      |
 |                               **API explorer**                               |                                  **Relay sample**                                   |
-|              ![API explorer](docs/screenshots/api-explorer.png)              | ![Sample applications page showing Relay](docs/screenshots/sample-applications.png) |
+|              ![API explorer](media/raw/macos/api-explorer.png)              | ![Sample applications page showing Relay](media/raw/macos/sample-applications.png) |
 
 ## Localhost API
 
@@ -215,7 +215,7 @@ chatgpt-controller-desktop/
 ├── src-tauri/               # Rust commands, Tauri configuration, native application
 ├── docs/
 │   ├── API.md               # Detailed HTTP API reference
-│   └── screenshots/         # Real application screenshots
+│   └── (screenshots moved to media/raw/macos/)
 ├── samples/relay/           # Independent native API client
 ├── PRODUCT.md               # Product scope and behavior
 ├── DESIGN.md                # Design system / Impeccable direction

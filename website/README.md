@@ -44,7 +44,7 @@ If adding a custom domain later, update `SITE_BASE_PATH` to an empty string and 
 - Routes: home, features, how it works, docs v1, FAQ, status, download, doc search.
 - Versioned docs are Git-managed Markdown under `src/content/docs`.
 - `scripts/build-search.mjs` creates a privacy-friendly static search index from those Markdown files. Search never needs a backend.
-- Screenshots are derived from the original app at `../docs/screenshots`, optimized for web delivery.
+- Screenshots are derived from the original app at `../media/raw/macos`, optimized for web delivery.
 - `design/concepts.md` records the three design directions and the selected one.
 - No fake ratings, customers, or product claims; download links must target verified published release assets.
 - Do not embed the local controller key, browser cookies, tokens, or credentials in the public site.

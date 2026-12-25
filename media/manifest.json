@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "repo": "chatgpt-controller-desktop",
+  "counts": {
+    "raw": 5,
+    "app-store": 0,
+    "microsoft-store": 0,
+    "play-store": 0,
+    "previews": 0,
+    "masters": 0
+  },
+  "preflight_summary": {
+    "total_assets": 5,
+    "assets_with_issues": 0
+  },
+  "assets": [
+    {
+      "path": "raw/macos/api-access.png",
+      "category": "raw",
+      "device": "macos",
+      "slot": null,
+      "bytes": 703582,
+      "mtime": "2026-10-28T12:47:02.995209+00:00",
+      "sha256": "72e6b42a37745d821ee5259b4cb49e0146a640947038c11d04ac1f86391fe01a",
+      "width": 2664,
+      "height": 1814,
+      "has_alpha": true,
+      "color_type": "RGBA-32bit",
+      "preflight": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "path": "raw/macos/api-explorer.png",
+      "category": "raw",
+      "device": "macos",
+      "slot": null,
+      "bytes": 698013,
+      "mtime": "2026-10-28T12:47:05.846546+00:00",
+      "sha256": "6696be2e2dd09f4724559983981d47f44ac2430926a60375699311248a4dfb21",
+      "width": 2664,
+      "height": 1814,
+      "has_alpha": true,
+      "color_type": "RGBA-32bit",
+      "preflight": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "path": "raw/macos/getting-started-connected.png",
+      "category": "raw",
+      "device": "macos",
+      "slot": null,
+      "bytes": 745378,
+      "mtime": "2026-10-28T12:47:45.805195+00:00",
+      "sha256": "7ffa4d48a8fd2c73d4d710dfd5dcd3211ca29646332f4ef65cf35d95d5d06cbf",
+      "width": 2664,
+      "height": 1814,
+      "has_alpha": true,
+      "color_type": "RGBA-32bit",
+      "preflight": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "path": "raw/macos/getting-started-offline.png",
+      "category": "raw",
+      "device": "macos",
+      "slot": null,
+      "bytes": 730536,
+      "mtime": "2026-10-28T12:47:00.349371+00:00",
+      "sha256": "6159cdf60cbdc342e6ca42a48c6afdbd6ad6a7c22369d7e9727e8f3ecfaa0bc9",
+      "width": 2664,
+      "height": 1814,
+      "has_alpha": true,
+      "color_type": "RGBA-32bit",
+      "preflight": {
+        "ok": true,
+        "issues": []
+      }
+    },
+    {
+      "path": "raw/macos/sample-applications.png",
+      "category": "raw",
+      "device": "macos",
+      "slot": null,
+      "bytes": 707854,
+      "mtime": "2026-10-28T12:47:11.636108+00:00",
+      "sha256": "156faab2714572670ad6968b2ff042de1b3f40d6e62f1d5697f68893af1658ef",
+      "width": 2664,
+      "height": 1814,
+      "has_alpha": true,
+      "color_type": "RGBA-32bit",
+      "preflight": {
+        "ok": true,
+        "issues": []
+      }
+    }
+  ]
+}
